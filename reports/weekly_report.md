@@ -1,20 +1,20 @@
 # GRBK Listing Flow Tracker
 
-Latest snapshot: **2026-11-28**
-Daily comparison baseline: **2026-11-27**
+Latest snapshot: **2026-11-29**
+Daily comparison baseline: **2026-11-28**
 Current week: **Week 32 (2026-11-27 to 2026-12-03)**
 
 ## Current snapshot movement
 
 | Segment | Active | New since prior | Removed / Sold Proxy | Net Change |
 |---|---:|---:|---:|---:|
-| Total tracked | 887 | 0 | 2 | -2 |
+| Total tracked | 887 | 0 | 0 | 0 |
 | Southgate Homes | 27 | 0 | 0 | 0 |
 | Trophy Signature Homes | 547 | 0 | 0 | 0 |
 | CB JENI Homes | 38 | 0 | 0 | 0 |
 | Normandy Homes | 73 | 0 | 0 | 0 |
 | Centre Living Homes | 34 | 0 | 0 | 0 |
-| The Providence Group | 134 | 0 | 2 | -2 |
+| The Providence Group | 134 | 0 | 0 | 0 |
 | GHO Homes | 34 | 0 | 0 | 0 |
 
 ## Weekly sales traction
@@ -36,6 +36,7 @@ Current week: **Week 32 (2026-11-27 to 2026-12-03)**
 |---|---:|---:|---:|
 | 2026-11-27 | 0 | 0 | 0 |
 | 2026-11-28 | 0 | 2 | -2 |
+| 2026-11-29 | 0 | 0 | 0 |
 
 ## Weekly history log
 
