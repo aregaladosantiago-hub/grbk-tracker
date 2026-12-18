@@ -1,46 +1,40 @@
 # GRBK Listing Flow Tracker
 
-Latest snapshot: **2026-12-17**
-Daily comparison baseline: **2026-12-16**
-Current week: **Week 34 (2026-12-11 to 2026-12-17)**
+Latest snapshot: **2026-12-18**
+Daily comparison baseline: **2026-12-17**
+Current week: **Week 35 (2026-12-18 to 2026-12-24)**
 
 ## Current snapshot movement
 
 | Segment | Active | New since prior | Removed / Sold Proxy | Net Change |
 |---|---:|---:|---:|---:|
-| Total tracked | 796 | 0 | 4 | -4 |
+| Total tracked | 792 | 8 | 12 | -4 |
 | Southgate Homes | 24 | 0 | 0 | 0 |
-| Trophy Signature Homes | 465 | 0 | 2 | -2 |
+| Trophy Signature Homes | 463 | 3 | 5 | -2 |
 | CB JENI Homes | 35 | 0 | 0 | 0 |
-| Normandy Homes | 67 | 0 | 0 | 0 |
-| Centre Living Homes | 36 | 0 | 0 | 0 |
-| The Providence Group | 137 | 0 | 2 | -2 |
-| GHO Homes | 32 | 0 | 0 | 0 |
+| Normandy Homes | 66 | 0 | 1 | -1 |
+| Centre Living Homes | 35 | 0 | 1 | -1 |
+| The Providence Group | 138 | 5 | 4 | +1 |
+| GHO Homes | 31 | 0 | 1 | -1 |
 
 ## Weekly sales traction
 
 | Segment | Active | Added this week | Removed / Sold Proxy | Net Change |
 |---|---:|---:|---:|---:|
-| Total tracked | 796 | 70 | 107 | -37 |
-| Southgate Homes | 24 | 0 | 1 | -1 |
-| Trophy Signature Homes | 465 | 63 | 85 | -22 |
-| CB JENI Homes | 35 | 1 | 3 | -2 |
-| Normandy Homes | 67 | 1 | 9 | -8 |
-| Centre Living Homes | 36 | 1 | 1 | 0 |
-| The Providence Group | 137 | 4 | 6 | -2 |
-| GHO Homes | 32 | 0 | 2 | -2 |
+| Total tracked | 792 | 8 | 12 | -4 |
+| Southgate Homes | 24 | 0 | 0 | 0 |
+| Trophy Signature Homes | 463 | 3 | 5 | -2 |
+| CB JENI Homes | 35 | 0 | 0 | 0 |
+| Normandy Homes | 66 | 0 | 1 | -1 |
+| Centre Living Homes | 35 | 0 | 1 | -1 |
+| The Providence Group | 138 | 5 | 4 | +1 |
+| GHO Homes | 31 | 0 | 1 | -1 |
 
 ## Daily movement this week
 
 | Date | Added | Removed / Sold Proxy | Net Change |
 |---|---:|---:|---:|
-| 2026-12-11 | 5 | 8 | -3 |
-| 2026-12-12 | 56 | 61 | -5 |
-| 2026-12-13 | 1 | 0 | +1 |
-| 2026-12-14 | 1 | 1 | 0 |
-| 2026-12-15 | 3 | 21 | -18 |
-| 2026-12-16 | 4 | 12 | -8 |
-| 2026-12-17 | 0 | 4 | -4 |
+| 2026-12-18 | 8 | 12 | -4 |
 
 ## Weekly history log
 
@@ -318,6 +312,14 @@ Current week: **Week 34 (2026-12-11 to 2026-12-17)**
 | Week 34 | 2026-12-11 to 2026-12-17 | Centre Living Homes | 36 | 1 | 1 | 0 | captured |
 | Week 34 | 2026-12-11 to 2026-12-17 | The Providence Group | 137 | 4 | 6 | -2 | captured |
 | Week 34 | 2026-12-11 to 2026-12-17 | GHO Homes | 32 | 0 | 2 | -2 | captured |
+| Week 35 | 2026-12-18 to 2026-12-24 | Total tracked | 792 | 8 | 12 | -4 | captured |
+| Week 35 | 2026-12-18 to 2026-12-24 | Southgate Homes | 24 | 0 | 0 | 0 | captured |
+| Week 35 | 2026-12-18 to 2026-12-24 | Trophy Signature Homes | 463 | 3 | 5 | -2 | captured |
+| Week 35 | 2026-12-18 to 2026-12-24 | CB JENI Homes | 35 | 0 | 0 | 0 | captured |
+| Week 35 | 2026-12-18 to 2026-12-24 | Normandy Homes | 66 | 0 | 1 | -1 | captured |
+| Week 35 | 2026-12-18 to 2026-12-24 | Centre Living Homes | 35 | 0 | 1 | -1 | captured |
+| Week 35 | 2026-12-18 to 2026-12-24 | The Providence Group | 138 | 5 | 4 | +1 | captured |
+| Week 35 | 2026-12-18 to 2026-12-24 | GHO Homes | 31 | 0 | 1 | -1 | captured |
 
 ## How to read it
 
